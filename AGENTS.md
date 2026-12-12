@@ -1,5 +1,15 @@
 # Agent Instructions
 
+## Mandatory global-first startup gate (every chat / agent / continuation)
+
+1. Read the entire canonical global rulebook, first line to last line: https://github.com/trankhanhduy1508-maker/CWS/blob/main/FOUNDER_GLOBAL_RULES.md. Do not skim, rely on memory, or substitute summaries/search snippets.
+2. Then read this repository's complete project-specific agent instructions and all referenced mandatory policies.
+3. Read the active project Spec/Plan/Roadmap/acceptance criteria/checkpoint and relevant source/tests before acting.
+4. A Founder prompt/form that states an outcome is an execution command. Begin implementation immediately after grounding; do not return a routine progress report, plan, TODO list or ask Founder to choose ordinary technical decisions.
+5. Missing target hardware blocks only target-specific tests. Continue research, source review, coding and every portable/static/unit/contract/mock test possible. Record source reasoning as VERIFIED_LOGIC, not runtime PASS.
+6. Keep logs, evidence and checkpoints in GitHub. Founder-facing communication is result-only by default: concise verified deliverable/link, or the exact genuine Founder-only/external blocker.
+
+
 ## Founder-wide product-only execution rule (mandatory)
 
 Before delegated work, read the canonical policy:
